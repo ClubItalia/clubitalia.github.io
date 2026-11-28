@@ -23,6 +23,13 @@
       "admin" : [ "Renzo Hex 07" ],
       "staff" : [ "CornPoP_02", "ELITE08ark", "Gabriel_ITA7 8f4c", "JaronaTheReal1", "ギガバイト b9b2" ]
     },
+    "c286c452-1c36-40e3-bee8-977e9a9222bc" : {
+      "name" : "CityLotusItaly",
+      "id" : "grp_a0d5f14f-bf26-470d-9dc1-b75be134b2db",
+      "hide_staff" : false,
+      "admin" : [ ],
+      "staff" : [ ]
+    },
     "8d6a36cc-8973-4232-87e9-67681a72cbbd" : {
       "name" : "Club Italia",
       "id" : "grp_4e511c34-26f8-46ee-a472-c673630bc803",
