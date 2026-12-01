@@ -107,6 +107,13 @@
       "admin" : [ "Asapda", "brusch3tta", "Feldarin", "LuxAeterni", "°MEL°", "_Pablito__", "-SAMUSO-", "WereWolfix", "༒η є м є ѕ ι ༒", "-ᆞMᆞᆞEᆞᆞEᆞᆞPᆞ-" ],
       "staff" : [ "DaLegitSara__", "Vortex126" ]
     },
+    "670cc63f-acb0-42ed-b4d8-1020ff07125c" : {
+      "name" : "REGULAR ITALIAN",
+      "id" : "grp_c39f61da-8ae5-400f-9872-03a4b66392e3",
+      "hide_staff" : false,
+      "admin" : [ ],
+      "staff" : [ ]
+    },
     "59bc1b47-e9dd-4d42-85fd-a9b8e0166d41" : {
       "name" : "Ride or die",
       "id" : "grp_0c9e25d2-95f3-4b0f-b6f5-21621f7800a9",
