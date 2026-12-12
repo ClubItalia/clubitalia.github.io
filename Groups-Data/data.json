@@ -65,6 +65,13 @@
       "admin" : [ "MurderDr0nesN" ],
       "staff" : [ ]
     },
+    "ba2e93a1-473d-4291-9506-05f691b5ac17" : {
+      "name" : "Il Ritrovo dei BuGz",
+      "id" : "grp_e7828269-1e4f-4199-adc2-3da1e9928a94",
+      "hide_staff" : true,
+      "admin" : [ ],
+      "staff" : [ ]
+    },
     "b1aff06d-ffb6-44fc-a288-6fa0ebb8edf5" : {
       "name" : "Italian Hangout",
       "id" : "grp_26042422-a435-432e-8811-9d3a2e494101",
