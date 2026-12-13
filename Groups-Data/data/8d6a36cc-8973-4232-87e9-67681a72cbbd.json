@@ -2,7 +2,10 @@
   "name" : "Club Italia",
   "has_logo" : true,
   "has_banner" : false,
-  "rules" : null,
+  "rules" : {
+    "title" : "Regolamento Club Italia",
+    "body" : "BENVENUT* NELLA NUOVA MAPPA PER LE COMMUNITY ITALIANE*\n\nQuesta mappa può essere personalizzata per il tuo gruppo.\nTramite il Discord di Club Italia - #Gruppi_Mappa\n\nSul Discord di Club Italia è disponibile un canale testuale dedicato ai feedback!\n\nIl vostro parere conta!\n\nEnjoy & have fun!"
+  },
   "statistics" : {
     "instances_created" : 0,
     "uptime_minutes" : 0,
