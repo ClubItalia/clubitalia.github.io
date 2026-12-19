@@ -9,6 +9,13 @@
       "admin" : [ "_Kevin", "PODI" ],
       "staff" : [ "l AndiKey l" ]
     },
+    "7bce03ea-0d4c-4844-8cdc-57f4382cd41f" : {
+      "name" : "Chillout",
+      "id" : "grp_ce307b8a-5417-49f0-ba6f-669e8425eaad",
+      "hide_staff" : false,
+      "admin" : [ "el_diocristo", "-SAMUSO-" ],
+      "staff" : [ ]
+    },
     "c286c452-1c36-40e3-bee8-977e9a9222bc" : {
       "name" : "CityLotusItaly",
       "id" : "grp_a0d5f14f-bf26-470d-9dc1-b75be134b2db",
@@ -71,13 +78,6 @@
       "hide_staff" : false,
       "admin" : [ "JaronaTheReal1", "Sluka64" ],
       "staff" : [ "BennyXD39", "bo_289", "Cicciogamer89", "LelyanVelv Hope", "Ray289", "Ron090f950", "Tesco_" ]
-    },
-    "7bce03ea-0d4c-4844-8cdc-57f4382cd41f" : {
-      "name" : "NEW ERA",
-      "id" : "grp_ce307b8a-5417-49f0-ba6f-669e8425eaad",
-      "hide_staff" : false,
-      "admin" : [ "el_diocristo", "-SAMUSO-" ],
-      "staff" : [ ]
     },
     "2363ea7e-2a31-4fc3-8e37-ee4aba716681" : {
       "name" : "Nova Core",
