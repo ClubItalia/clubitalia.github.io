@@ -72,6 +72,13 @@
       "admin" : [ "animanga0", "REV-Dany" ],
       "staff" : [ ]
     },
+    "2c569ba2-1b9d-4d69-917d-f36b1ca80391" : {
+      "name" : "ITA PARADISE",
+      "id" : "grp_4f41fba1-2757-4f3e-a917-d29e83e403f7",
+      "hide_staff" : false,
+      "admin" : [ ],
+      "staff" : [ ]
+    },
     "dd6e49d4-1ab4-442f-ba93-f18dc335ef96" : {
       "name" : "NerdITALIA",
       "id" : "grp_3fc86287-b9db-42a1-9e5a-c0da01203ef3",
