@@ -76,7 +76,7 @@
       "name" : "ITA PARADISE",
       "id" : "grp_4f41fba1-2757-4f3e-a917-d29e83e403f7",
       "hide_staff" : false,
-      "admin" : [ ],
+      "admin" : [ "~Gold" ],
       "staff" : [ ]
     },
     "dd6e49d4-1ab4-442f-ba93-f18dc335ef96" : {
