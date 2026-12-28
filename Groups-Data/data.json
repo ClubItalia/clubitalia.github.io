@@ -16,6 +16,13 @@
       "admin" : [ "el_diocristo", "-SAMUSO-" ],
       "staff" : [ ]
     },
+    "1304e344-d2e2-412c-a0a2-301017e9461c" : {
+      "name" : "Chill Zone",
+      "id" : "grp_d0536686-2fcd-41f7-b4e2-c5abcf0ce4fc",
+      "hide_staff" : false,
+      "admin" : [ ],
+      "staff" : [ ]
+    },
     "c286c452-1c36-40e3-bee8-977e9a9222bc" : {
       "name" : "CityLotusItaly",
       "id" : "grp_a0d5f14f-bf26-470d-9dc1-b75be134b2db",
